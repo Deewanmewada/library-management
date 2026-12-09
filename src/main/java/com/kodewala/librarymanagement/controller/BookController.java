@@ -35,6 +35,7 @@ public class BookController {
         return  "deleted :" + id;
     }
 
+    // update api
     @GetMapping("/update/{id}")
     public BookResponse update(@PathVariable("id") Long id, @RequestBody BookRequest request) {
 
